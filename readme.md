@@ -2,7 +2,7 @@
 
 ## Statement
 
-This repository contains a self-contained **Tier-1 Diamond iO** public obfuscated program `tier1_L6.dio` and a standalone, zero-secret reference evaluator `eval_diamond_io.py`.
+This repository contains a **Tier-1 Diamond iO** public obfuscated program `tier1_L6.dio` and a standalone, zero-secret reference evaluator `eval_diamond_io.py`.
 
 *Tier-1 Scope:* Proves end-to-end algebraic correctness, trapdoor-free public matrix evaluation, and third-party post-quantum signature verification at compact lattice rank ($q = 2^{124}$, $m_P = 1408$) prior to scaling matrix dimensions to full cryptographic security parameters.
 
